@@ -1,0 +1,6 @@
+/* Seeded input-only engine playthrough, not a human or browser recording. */
+const assert=require('node:assert/strict'),{Game,constants:C}=require('../03-reference/core.js');
+const g=new Game();let seed=123456,offset=0,prev=0;const random=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+const reflect=x=>{const w=C.W-2*C.R;let t=((x-C.R)%(2*w)+2*w)%(2*w);return C.R+(t>w?2*w-t:t)};
+for(let i=0;i<180000;i++){if(g.state==='ready')g.launch();if(g.state==='clear'){console.log('clear',g.level+1,g.score,g.ticks);g.next();prev=0}if(g.state==='won'||g.state==='lost'){console.log(g.state,g.level+1,g.score,g.lives,g.ticks);break}let b=g.balls.filter(b=>b.vy>0).sort((a,b)=>a.vy===b.vy?b.y-a.y:(C.PY-C.R-a.y)/a.vy-(C.PY-C.R-b.y)/b.vy)[0];if(b){if(!prev)offset=(random()-.5)*.88*g.paddle.w;prev=1;let when=Math.max(0,(C.PY-C.R-b.y)/b.vy),future=reflect(b.x+b.vx*when);g.move(future-offset)}else prev=0;g.step()}
+assert.equal(g.state,'won');assert.equal(g.level,4);assert.equal(g.score,28100);assert.equal(g.lives,3);console.log('PASS: all five levels won through ordinary move/launch/next inputs only; 28100 total score.')

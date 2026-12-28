@@ -1,0 +1,13 @@
+PASS Desktop initial state and 640×480 logical canvas
+PASS Real pointer starts and advances simulation
+PASS Pointer positions paddle on court
+PASS Real pause click freezes simulation and timer
+PASS Language switching preserves paused game
+PASS Resume and real Escape pause
+PASS Restart resets score, lives, level
+PASS Real keyboard Space starts game and ArrowLeft moves paddle
+PASS 320px responsive layout and touch
+PASS 390px responsive and reduced motion media
+PASS Keyboard Tab focuses a real button
+PASS No external HTTP requests or runtime exceptions
+{"node":"v26.15.0","browser":"Edg/159.0.4402.78","pass":12,"total":12}

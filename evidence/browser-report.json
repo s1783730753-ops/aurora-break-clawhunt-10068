@@ -1,0 +1,64 @@
+{
+  "node": "v26.15.0",
+  "browser": "Edg/159.0.4402.78",
+  "checks": [
+    {
+      "name": "Desktop initial state and 640×480 logical canvas",
+      "ok": true
+    },
+    {
+      "name": "Real pointer starts and advances simulation",
+      "ok": true
+    },
+    {
+      "name": "Pointer positions paddle on court",
+      "ok": true
+    },
+    {
+      "name": "Real pause click freezes simulation and timer",
+      "ok": true
+    },
+    {
+      "name": "Language switching preserves paused game",
+      "ok": true
+    },
+    {
+      "name": "Resume and real Escape pause",
+      "ok": true
+    },
+    {
+      "name": "Restart resets score, lives, level",
+      "ok": true
+    },
+    {
+      "name": "Real keyboard Space starts game and ArrowLeft moves paddle",
+      "ok": true
+    },
+    {
+      "name": "320px responsive layout and touch",
+      "ok": true
+    },
+    {
+      "name": "390px responsive and reduced motion media",
+      "ok": true
+    },
+    {
+      "name": "Keyboard Tab focuses a real button",
+      "ok": true
+    },
+    {
+      "name": "No external HTTP requests or runtime exceptions",
+      "ok": true
+    }
+  ],
+  "pass": 12,
+  "total": 12,
+  "networkRequests": [
+    "project:/03-reference/index.html",
+    "project:/03-reference/style.css",
+    "project:/03-reference/levels.js",
+    "project:/03-reference/core.js",
+    "project:/03-reference/app.js"
+  ],
+  "errors": []
+}

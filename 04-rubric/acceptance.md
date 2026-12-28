@@ -5,7 +5,7 @@
 |---|---|---|
 | V1 | 640×480逻辑场、深蓝极光主题、发光球和挡板、普通/双层/钢砖辨识明确；/ logical 640×480 field, navy aurora theme, luminous ball/paddle, distinct normal/reinforced/steel. | Compare desktop playing and input SVG/tokens; inspect each tile. |
 | V2 | 1440、390、320宽无横向溢出，场地保持4:3，操作按钮≥44 CSS px（移动覆盖层发球≥36px）；/ no horizontal overflow at all three widths, 4:3 court, controls ≥44px (mobile overlay ≥36px). | Browser viewport and screenshot. |
-| F1 | 五关布局与输入 JSON 相同、彼此不同；清除普通/双层/道具砖后显示下一关，钢砖不计，最终胜利。/ Five distinct exact input layouts, clear remaining breakable tiles only, next and final victory. | Node tests 1,10; manual gameplay. |
+| F1 | 五关布局与输入 JSON 相同、彼此不同；清除普通/双层/道具砖后显示下一关，钢砖不计，最终胜利。/ Five distinct exact input layouts, clear remaining breakable tiles only, next and final victory. | Node tests 1,10; run seeded input-only playthrough (all five levels, 28,100 score). |
 | F2 | 键盘/鼠标/触摸移动，空格发球，Esc暂停，按钮可聚焦，以中英切换且保持游戏。/ Keyboard, pointer and touch; Space launch; Escape pause; focusable controls; language switch preserves state. | CDP browser tests 2–10 and visible focus; language test. |
 | Q1 | 固定每秒60逻辑步、子步≤2px，球速210–520；520px/s正向撞击18px砖不穿透。/ Fixed 60Hz, ≤2px substeps, speed 210–520; 520px/s direct hit on 18px brick does not tunnel. | Inspect constants and run core tests 2,3,6. |
 | Q2 | 普通砖+100，双层砖首次0/第二次+200且不能重复得分，钢砖0不可破坏。/ normal +100, reinforced first 0 then +200 once, steel 0 unbreakable. | Core 3–5. |

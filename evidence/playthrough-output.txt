@@ -1,0 +1,6 @@
+clear 1 3200 7867
+clear 2 8200 12595
+clear 3 13100 17119
+clear 4 19500 25638
+won 5 28100 3 32878
+PASS: all five levels won through ordinary move/launch/next inputs only; 28100 total score.

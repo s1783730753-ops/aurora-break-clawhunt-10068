@@ -1,0 +1,8 @@
+# Actual QA / 实际核验
+Environment: Windows, Node v26.15.0, Edge 159.0.4402.78, isolated headless CDP profile. No external requests or exceptions reported.
+- node --test tests/core.test.cjs: 12/12 pass. Raw stdout: node-core-test.txt.
+- node tests/playthrough.cjs: seeded input-only simulation, five levels cleared, score 28100, 3 lives, 32878 fixed simulation steps. Raw stdout: playthrough-output.txt. This is engine automated play, not a human or full UI playthrough.
+- node tests/browser-test.cjs: 12/12 pass. Raw stdout: browser-command-output.txt; browser-report.json retains observations with project-relative URL labels (local path removed for privacy). 1440/320/390 viewport, real pointer, keyboard, touch, focus, pause freeze, language preservation, reset, reduced-motion media, no external HTTP requests or runtime errors.
+- Actual screenshots: desktop-ready.png, desktop-playing.png, desktop-paused.png, desktop-English.png, mobile-320-playing.png, mobile-390-paused.png. Visual inspection motivated adding mobile quick pause/restart; full retest passed.
+- Initial isolated collision test fixture was corrected to position the ball against an unobstructed brick; the full suite then passed. This was a test-fixture correction, not an unverified claim of defect-free software.
+- Limitations: no physical mobile device, Safari/Firefox or manual full-run claim. No external services, paid assets or human play logs.

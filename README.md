@@ -13,7 +13,10 @@ A complete difficult-level visual coding exercise for ClawHunt #10068 / B1-01141
 **Verification / 核验**:
 ```sh
 node --test tests/core.test.cjs
+node tests/playthrough.cjs
 # Node 22+ and installed Edge; set BROWSER_EXE to another Chromium binary if needed.
 node tests/browser-test.cjs
 ```
 The browser harness launches an isolated headless profile and does not use personal browsing data. Screenshots and raw report are in evidence. The simulation tests use deterministic fixtures for exact gameplay transitions and edge cases; UI test inputs use real CDP events. Browser tests do not imply a complete playthrough in the UI, and do not test other browsers or devices physically. No fake human play logs or metrics are provided.
+
+Seeded input-only engine playthrough demonstrates five reachable levels, 28,100 score, 3 lives. It is simulated automatic input via ordinary move/launch/next calls, not a human or full UI playthrough. See evidence/playthrough-output.txt.
