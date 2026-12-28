@@ -1,0 +1,20 @@
+✔ five independent layouts and exact material mapping (3.330223ms)
+✔ ready state follows paddle and launch speed (0.389597ms)
+✔ maximum-speed collision does not tunnel through isolated normal brick (0.7884ms)
+✔ reinforced first hit cracks, second destroys once +200 (0.338331ms)
+✔ steel remains intact and not counted (0.238074ms)
+✔ side versus center angle with speed bounded (1.231967ms)
+✔ multiple balls below floor charge exactly one life only when last lost (0.432666ms)
+✔ expand drop catch, eight simulation seconds, pause freeze (4.423189ms)
+✔ multiball drop increases up to 3, never beyond (0.335285ms)
+✔ five level transitions ignore steel, preserve score and lives, then win (0.763754ms)
+✔ lose final life and reset (0.219008ms)
+✔ deterministic repeat simulation for 1200 fixed steps (12.214104ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 173.642335
